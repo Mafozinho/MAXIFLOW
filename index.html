@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Certificados Técnicos - MaxiFlow</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Calibri", sans-serif;
+      color: #fff;
+      background: url('mangueira.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Overlay suave */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.2);
+      z-index: 0;
+    }
+
+    /* Cabeçalho superior */
+    header {
+      background: rgba(0, 0, 0, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+      flex-wrap: wrap;
+      z-index: 1;
+    }
+
+    header .logos {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    header .logos img {
+      height: 50px;
+    }
+
+    header .search {
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 10px;
+    }
+
+    header .search input {
+      width: 250px;
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      background: #333;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    /* Menu de navegação */
+    nav {
+      background: rgba(17, 17, 17, 0.9);
+      border-top: 1px solid #ffb400;
+      text-align: center;
+      padding: 10px 0;
+      text-transform: uppercase;
+      z-index: 1;
+    }
+
+    nav a {
+      color: #ffb400;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    /* Conteúdo */
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      z-index: 1;
+    }
+
+    .container {
+      text-align: center;
+      display: inline-block;
+      padding: 40px;
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .container h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #fff;
+      text-transform: uppercase;
+      font-family: "Calibri", sans-serif;
+    }
+
+    .container p {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #fff;
+      font-family: "Calibri", sans-serif;
+    }
+
+    /* Botões elegantes */
+    a.button {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      border: 2px solid #fff; /* borda branca */
+      background: transparent; /* fundo transparente */
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    a.button:hover {
+      background: rgba(255, 255, 255, 0.1); /* leve efeito de fundo */
+      transform: scale(1.05);
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      header .search {
+        justify-content: flex-start;
+        width: 100%;
+      }
+
+      header .search input {
+        width: 100%;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+      }
+
+      .container {
+        padding: 30px 15px;
+      }
+
+      .container h2 {
+        font-size: 22px;
+      }
+
+      .container p {
+        font-size: 16px;
+      }
+
+      a.button {
+        font-size: 15px;
+        padding: 10px 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header .logos img {
+        height: 40px;
+      }
+
+      nav {
+        font-size: 13px;
+      }
+
+      .container h2 {
+        font-size: 20px;
+      }
+
+      .container p {
+        font-size: 14px;
+      }
+
+      a.button {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logos">
+      <img src="logo.png" alt="Logo MaxiFlow">
+      <img src="parkerstore.png" alt="Logo Parker Store">
+    </div>
+
+    <div class="search">
+      <input type="text" placeholder="Procurar...">
+    </div>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Quem Somos</a>
+    <a href="#">Serviços</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <main>
+    <div class="container">
+      <h2>Certificado Técnico - 471TC-4</h2>
+      <p>Escolha uma das opções abaixo:</p>
+
+      <a href="Certificado.pdf" target="_blank" class="button">📄 Ver Certificado</a>
+      <a href="https://ph.parker.com/br/pt/product/hydraulic-industry-standard-hose-5800-2500-psi-471-hose/471tc-4" target="_blank" class="button">🔗 Ficha Técnica Parker</a>
+    </div>
+  </main>
+</body>
+</html>
